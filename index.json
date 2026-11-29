@@ -2,6 +2,13 @@
   "format": 2,
   "plugins": [
     {
+      "name": "animator",
+      "label": "Animator",
+      "icon": "ph-film-slate",
+      "description": "Write SVG cartoons in TypeScript — heroes, sets and *.anime.ts scenes — play them on the canvas and render them to MP4 video.",
+      "source": "github:hyper-code-harness/animator"
+    },
+    {
       "name": "architecture-map",
       "label": "Architecture map",
       "icon": "ph-graph",
