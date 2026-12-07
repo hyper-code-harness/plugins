@@ -1,0 +1,7 @@
+{
+  "name": "fhir",
+  "label": "FHIR Community",
+  "icon": "ph-heartbeat",
+  "description": "Mirror public FHIR community sources into Postgres — chat.fhir.org (Zulip) and HL7 FHIR JIRA issues with comments — with search, hot discussions, issue-to-chat links and News digests.",
+  "source": "github:HealthSamurai/hyper-fhir"
+}
