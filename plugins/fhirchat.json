@@ -1,0 +1,7 @@
+{
+  "name": "fhirchat",
+  "label": "FHIR Chat",
+  "icon": "ph-chats-circle",
+  "description": "Search, read and query a read-only mirror of the public FHIR community chat (chat.fhir.org) served by a fhirchat service.",
+  "source": "github:HealthSamurai/hyper-fhirchat"
+}
